@@ -42,6 +42,10 @@ const uint8_t pth_side_layout[MATRIX_ROWS][MATRIX_COLS] PROGMEM = LAYOUT_split_3
                         PTH_L, PTH_L, PTH_L,    PTH_R, PTH_R, PTH_R
 );
 
+float pth_get_prediction_factor_for_hold(void) {
+    return 1.1f;
+}
+
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 [L_BASE]=LAYER(LAYER_BASE),
 [L_MEDIA]=LAYER(LAYER_MEDIA),
